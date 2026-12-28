@@ -24,7 +24,7 @@ import { setNotificationInset } from '#notifications/notificationsSlice';
 import { useDispatch } from '#redux';
 
 const COLUMN_COUNT = 3;
-const ROW_COUNT = 2;
+const ROW_COUNT = 3;
 const PILL_HEIGHT = 15;
 const ROW_HEIGHT = 70;
 const TOTAL_HEIGHT = ROW_HEIGHT * ROW_COUNT;
@@ -158,6 +158,12 @@ export function MobileNavTabs() {
       path: '/settings',
       style: navTabStyle,
       Icon: SvgCog,
+    },
+    {
+      name: t('Loan calculator'),
+      path: '/loans',
+      style: navTabStyle,
+      Icon: SvgWallet,
     },
   ].map(tab => (
     <NavTab key={tab.path} onClick={() => openDefault()} {...tab} />
